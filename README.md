@@ -74,7 +74,7 @@ A marketing campaign dataset with <b>2,240 customers</b> and <b>29 columns</b> (
 </table>
 
 <p align="center">
-  <img src="" width="500" alt="Target distribution">
+  <img src="https://github.com/Sneha-AT12/customer-purchase-propensity-prediction/blob/main/Images/download.png?raw=true" width="500" alt="Target distribution">
 </p>
 <p align="center"><i>The target is imbalanced: 334 customers responded (14.9%) and 1,906 did not.</i></p>
 
