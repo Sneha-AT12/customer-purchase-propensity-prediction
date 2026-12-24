@@ -144,12 +144,12 @@ A marketing campaign dataset with <b>2,240 customers</b> and <b>29 columns</b> (
 </table>
 
 <p align="center">
-  <img src="images/2_confusion_matrix.png" width="450" alt="Confusion matrix">
+  <img src="https://github.com/Sneha-AT12/customer-purchase-propensity-prediction/blob/main/Images/download%20(1).png?raw=true" width="450" alt="Confusion matrix">
 </p>
 <p align="center"><i>Confusion matrix on the test set: 290 true negatives, 89 false positives, 22 false negatives, 47 true positives.</i></p>
 
 <p align="center">
-  <img src="images/3_roc_curve.png" width="500" alt="ROC curve">
+  <img src="https://github.com/Sneha-AT12/customer-purchase-propensity-prediction/blob/main/Images/download%20(2).png?raw=true" width="500" alt="ROC curve">
 </p>
 <p align="center"><i>ROC curve with AUC 0.817, well above the random line.</i></p>
 
@@ -186,12 +186,12 @@ I compared two views: the <b>Logistic Regression coefficients</b> (direction and
 </p>
 
 <p align="center">
-  <img src="images/4_feature_importance_lr.png" width="700" alt="Feature importance from Logistic Regression">
+  <img src="https://github.com/Sneha-AT12/customer-purchase-propensity-prediction/blob/main/Images/download%20(3).png?raw=true" width="700" alt="Feature importance from Logistic Regression">
 </p>
 <p align="center"><i>Logistic Regression: absolute coefficient for each feature.</i></p>
 
 <p align="center">
-  <img src="images/5_feature_importance_rf.png" width="700" alt="Feature importance from Random Forest">
+  <img src="https://github.com/Sneha-AT12/customer-purchase-propensity-prediction/blob/main/Images/download%20(4).png?raw=true" width="700" alt="Feature importance from Random Forest">
 </p>
 <p align="center"><i>Random Forest: feature importance.</i></p>
 
